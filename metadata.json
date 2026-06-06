@@ -1,0 +1,6 @@
+{
+  "name": "德福听力模拟考 (TestDaF Listening)",
+  "description": "一款专业的德语德福听力模拟考试应用，支持自动生成听力材料、题目及评分。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
